@@ -1,2 +1,3 @@
-# advanced-video-platform-2kd6
-Automated issue comment bot repository
+# Advanced Video Platform 2Kd6
+
+Automated issue comment bot repository.
